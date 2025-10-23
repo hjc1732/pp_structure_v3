@@ -1,0 +1,21 @@
+identity:
+  author: "hujincheng"
+  name: "pp_structure_v3"
+  label:
+    en_US: "pp_structure_v3"
+    zh_Hans: "pp_structure_v3"
+    pt_BR: "pp_structure_v3"
+    ja_JP: "pp_structure_v3"
+  description:
+    en_US: "PDF文件解析"
+    zh_Hans: "PDF文件解析"
+    pt_BR: "PDF文件解析"
+    ja_JP: "PDF文件解析"
+  icon: "icon.svg"
+
+extra:
+  python:
+    source: provider/pp_structure_v3.py
+
+tools:
+  - tools/pp_structure_v3.yaml

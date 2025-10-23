@@ -1,0 +1,34 @@
+identity:
+  name: "pp_structure_v3"
+  author: "hujincheng"
+  label:
+    en_US: "pp_structure_v3"
+    zh_Hans: "pp_structure_v3"
+    pt_BR: "pp_structure_v3"
+    ja_JP: "pp_structure_v3"
+description:
+  human:
+    en_US: "PDF文件解析"
+    zh_Hans: "PDF文件解析"
+    pt_BR: "PDF文件解析"
+    ja_JP: "PDF文件解析"
+  llm: "PDF文件解析"
+parameters:
+  - name: file
+    type: files
+    required: true
+    label:
+      en_US: file
+      zh_Hans: 文件
+      pt_BR:  文件
+      ja_JP:  文件
+    human_description:
+      en_US: "PDF文件解析"
+      zh_Hans: "PDF文件解析"
+      pt_BR: "PDF文件解析"
+      ja_JP: "PDF文件解析"
+    llm_description: "PDF文件解析"
+    form: form
+extra:
+  python:
+    source: tools/pp_structure_v3.py
